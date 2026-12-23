@@ -1,0 +1,105 @@
+season,team,played,wins,losses,ties,pf,pa,win_pct
+1,Bengal Warriors,14,4,9,1,446,531,28.57
+1,Bengaluru Bulls,16,8,7,1,524,499,50.0
+1,Dabang Delhi K.C.,14,5,8,1,473,500,35.71
+1,Jaipur Pink Panthers,16,12,3,1,609,478,75.0
+1,Patna Pirates,16,8,6,2,524,519,50.0
+1,Puneri Paltan,14,2,12,0,429,556,14.29
+1,Telugu Titans,14,6,5,3,516,490,42.86
+1,U Mumba,16,9,4,3,571,519,56.25
+2,Bengal Warriors,14,4,9,1,367,430,28.57
+2,Bengaluru Bulls,16,10,6,0,507,457,62.5
+2,Dabang Delhi K.C.,14,4,9,1,396,464,28.57
+2,Jaipur Pink Panthers,14,6,7,1,442,399,42.86
+2,Patna Pirates,16,7,8,1,445,488,43.75
+2,Puneri Paltan,14,2,11,1,391,465,14.29
+2,Telugu Titans,16,9,4,3,585,493,56.25
+2,U Mumba,16,14,2,0,489,426,87.5
+3,Bengal Warriors,16,9,7,0,460,450,56.25
+3,Bengaluru Bulls,14,2,12,0,363,465,14.29
+3,Dabang Delhi K.C.,14,1,12,1,384,526,7.14
+3,Jaipur Pink Panthers,14,4,8,2,364,427,28.57
+3,Patna Pirates,16,12,2,2,594,468,75.0
+3,Puneri Paltan,16,8,5,3,510,433,50.0
+3,Telugu Titans,14,7,7,0,427,437,50.0
+3,U Mumba,16,13,3,0,502,398,81.25
+4,Bengal Warriors,14,3,9,2,378,438,21.43
+4,Bengaluru Bulls,14,5,8,1,360,415,35.71
+4,Dabang Delhi K.C.,14,4,9,1,419,412,28.57
+4,Jaipur Pink Panthers,16,9,6,1,475,451,56.25
+4,Patna Pirates,16,12,4,0,492,466,75.0
+4,Puneri Paltan,16,7,7,2,515,491,43.75
+4,Telugu Titans,16,8,6,2,506,454,50.0
+4,U Mumba,14,7,6,1,400,418,50.0
+5,Bengal Warriors,24,11,7,6,748,757,45.83
+5,Bengaluru Bulls,22,8,11,3,689,679,36.36
+5,Dabang Delhi K.C.,22,5,16,1,597,731,22.73
+5,Gujarat Giants,24,16,5,3,775,641,66.67
+5,Haryana Steelers,23,13,6,4,727,726,56.52
+5,Jaipur Pink Panthers,22,8,13,1,631,722,36.36
+5,Patna Pirates,26,14,7,5,1050,921,53.85
+5,Puneri Paltan,24,16,8,0,766,683,66.67
+5,Tamil Thalaivas,22,6,14,2,681,752,27.27
+5,Telugu Titans,22,7,12,3,696,698,31.82
+5,U Mumba,22,10,12,0,707,757,45.45
+5,U.P. Yoddha,23,8,11,4,762,762,34.78
+6,Bengal Warriors,23,12,9,2,725,734,52.17
+6,Bengaluru Bulls,24,15,7,2,887,767,62.5
+6,Dabang Delhi K.C.,24,12,10,2,823,824,50.0
+6,Gujarat Giants,25,18,5,2,876,769,72.0
+6,Haryana Steelers,22,6,14,2,716,806,27.27
+6,Jaipur Pink Panthers,22,6,13,3,711,780,27.27
+6,Patna Pirates,22,9,11,2,800,835,40.91
+6,Puneri Paltan,22,8,12,2,649,695,36.36
+6,Tamil Thalaivas,22,5,13,4,672,743,22.73
+6,Telugu Titans,22,8,13,1,647,702,36.36
+6,U Mumba,23,15,6,2,856,672,65.22
+6,U.P. Yoddha,25,10,11,4,813,848,40.0
+7,Bengal Warriors,24,16,5,3,868,790,66.67
+7,Bengaluru Bulls,24,12,11,1,868,855,50.0
+7,Dabang Delhi K.C.,24,16,5,3,890,823,66.67
+7,Gujarat Giants,22,7,13,2,686,668,31.82
+7,Haryana Steelers,23,13,9,1,809,802,56.52
+7,Jaipur Pink Panthers,22,9,11,2,700,713,40.91
+7,Patna Pirates,22,8,13,1,774,745,36.36
+7,Puneri Paltan,22,7,12,3,744,816,31.82
+7,Tamil Thalaivas,22,4,15,3,642,761,18.18
+7,Telugu Titans,22,6,13,3,725,792,27.27
+7,U Mumba,24,13,9,2,785,732,54.17
+7,U.P. Yoddha,23,13,8,2,770,764,56.52
+8,Bengal Warriors,22,10,10,2,752,770,45.45
+8,Bengaluru Bulls,24,12,10,2,903,835,50.0
+8,Dabang Delhi K.C.,24,14,6,4,803,790,58.33
+8,Gujarat Giants,23,10,9,4,731,746,43.48
+8,Haryana Steelers,22,10,9,3,738,767,45.45
+8,Jaipur Pink Panthers,22,10,10,2,753,738,45.45
+8,Patna Pirates,24,17,6,1,871,744,70.83
+8,Puneri Paltan,23,12,10,1,811,790,52.17
+8,Tamil Thalaivas,22,5,12,5,729,774,22.73
+8,Telugu Titans,22,1,17,4,721,851,4.55
+8,U Mumba,22,9,11,2,681,718,40.91
+8,U.P. Yoddha,24,11,11,2,861,831,45.83
+9,Bengal Warriors,22,8,11,3,804,816,36.36
+9,Bengaluru Bulls,24,14,9,1,946,895,58.33
+9,Dabang Delhi K.C.,23,10,11,2,911,926,43.48
+9,Gujarat Giants,22,9,11,2,833,849,40.91
+9,Haryana Steelers,22,10,10,2,770,754,45.45
+9,Jaipur Pink Panthers,24,17,6,1,956,758,70.83
+9,Patna Pirates,22,8,11,3,723,781,36.36
+9,Puneri Paltan,24,15,7,2,872,808,62.5
+9,Tamil Thalaivas,24,10,9,5,853,850,41.67
+9,Telugu Titans,22,2,20,0,633,878,9.09
+9,U Mumba,22,10,12,0,715,743,45.45
+9,U.P. Yoddha,23,12,8,3,854,812,52.17
+10,Bengal Warriors,22,9,11,2,820,863,40.91
+10,Bengaluru Bulls,22,8,12,2,734,801,36.36
+10,Dabang Delhi K.C.,23,13,7,3,829,778,56.52
+10,Gujarat Giants,23,13,10,0,785,770,56.52
+10,Haryana Steelers,25,15,9,1,920,915,60.0
+10,Jaipur Pink Panthers,23,16,4,3,843,706,69.57
+10,Patna Pirates,24,12,9,3,874,838,50.0
+10,Puneri Paltan,24,19,2,3,950,678,79.17
+10,Tamil Thalaivas,22,9,13,0,832,800,40.91
+10,Telugu Titans,22,2,19,1,736,979,9.09
+10,U Mumba,22,6,13,3,796,875,27.27
+10,U.P. Yoddha,22,4,17,1,743,859,18.18

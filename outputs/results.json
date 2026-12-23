@@ -1,0 +1,126 @@
+{
+  "matches": 1064,
+  "player_rows": 13737,
+  "ties": 101,
+  "close_pct": 34.02255639097744,
+  "welch": {
+    "mean_s1_4": 61.92916666666667,
+    "mean_s5_10": 68.3871359223301,
+    "t": -8.56656777743215,
+    "p": 1.950882428175953e-16,
+    "n1": 240,
+    "n2": 824
+  },
+  "home": {
+    "n": 344,
+    "home_wins": 161,
+    "rate": 0.4680232558139535,
+    "p": 0.2574996925074189
+  },
+  "normality": {
+    "W": 0.988113504755134,
+    "p": 1.3624710134104253e-07,
+    "skew": 0.44164836264609886,
+    "n": 1064
+  },
+  "tie_chi2": {
+    "chi2": 3.1945010124396602,
+    "p": 0.9560815838871979,
+    "dof": 9
+  },
+  "champions": {
+    "1": "Jaipur Pink Panthers",
+    "2": "U Mumba",
+    "3": "Patna Pirates",
+    "4": "Patna Pirates",
+    "5": "Patna Pirates",
+    "6": "Bengaluru Bulls",
+    "7": "Bengal Warriors",
+    "8": "Dabang Delhi K.C.",
+    "9": "Jaipur Pink Panthers",
+    "10": "Puneri Paltan"
+  },
+  "corr": {
+    "tackle points / match": 0.4967,
+    "tackle success %": 0.6648,
+    "raid points / match": 0.1985,
+    "raid success %": 0.2935,
+    "points conceded / match": -0.5701,
+    "points scored / match": 0.4798,
+    "all-outs inflicted / match": 0.361,
+    "all-outs conceded / match": -0.4036
+  },
+  "top_players": [
+    {
+      "name": "Pardeep Narwal",
+      "points": 1236,
+      "super10": 65
+    },
+    {
+      "name": "Maninder Singh",
+      "points": 1021,
+      "super10": 53
+    },
+    {
+      "name": "Rahul Chaudhari",
+      "points": 953,
+      "super10": 46
+    },
+    {
+      "name": "Deepak Niwas Hooda",
+      "points": 872,
+      "super10": 31
+    },
+    {
+      "name": "Pawan Kumar",
+      "points": 821,
+      "super10": 40
+    }
+  ],
+  "top2_share": 67.83214181293539,
+  "checks": {
+    "match": 47,
+    "close": 5,
+    "info": 1
+  },
+  "win_pct": {
+    "U Mumba": 53.8,
+    "Gujarat Giants": 52.5,
+    "Patna Pirates": 52.5,
+    "Jaipur Pink Panthers": 49.7,
+    "Haryana Steelers": 48.9,
+    "Puneri Paltan": 48.2,
+    "Bengaluru Bulls": 47.0,
+    "Bengal Warriors": 44.1,
+    "Dabang Delhi K.C.": 42.9,
+    "U.P. Yoddha": 41.4,
+    "Telugu Titans": 29.2,
+    "Tamil Thalaivas": 29.1
+  },
+  "season_std": {
+    "U Mumba": 18.3,
+    "Gujarat Giants": 15.7,
+    "Patna Pirates": 15.2,
+    "Jaipur Pink Panthers": 17.6,
+    "Haryana Steelers": 12.1,
+    "Puneri Paltan": 21.5,
+    "Bengaluru Bulls": 15.1,
+    "Bengal Warriors": 14.0,
+    "Dabang Delhi K.C.": 18.5,
+    "U.P. Yoddha": 13.8,
+    "Telugu Titans": 18.9,
+    "Tamil Thalaivas": 10.0
+  },
+  "season_avg_total": {
+    "1": 68.2,
+    "2": 60.4,
+    "3": 60.1,
+    "4": 59.1,
+    "5": 64.0,
+    "6": 66.5,
+    "7": 67.6,
+    "8": 68.3,
+    "9": 72.0,
+    "10": 72.0
+  }
+}

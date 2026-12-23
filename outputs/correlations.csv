@@ -1,0 +1,9 @@
+metric,r,p,n
+tackle points / match,0.4967,0.0,104
+tackle success %,0.6648,0.0,48
+raid points / match,0.1985,0.0434,104
+raid success %,0.2935,0.0429,48
+points conceded / match,-0.5701,0.0,104
+points scored / match,0.4798,0.0,104
+all-outs inflicted / match,0.361,0.0002,104
+all-outs conceded / match,-0.4036,0.0,104

@@ -1,0 +1,42 @@
+id,stdlib_value,pandas_value,result
+A2,10,10,agree
+A4a,2094,2094.0,agree
+A4b,2092,2092.0,agree
+A5,12,12,agree
+B1a,61.929167,61.9292,agree
+B1b,68.387136,68.3871,agree
+B2a,344,344.0,agree
+B2b,46.802326,46.8023,agree
+B2c,0.2575,0.2575,agree
+B3b,0.441648,0.441648,agree
+B4a,0.496685,0.496685,agree
+B4b,0.664755,0.664755,agree
+B5a,0.198505,0.198505,agree
+B5b,0.293506,0.293506,agree
+B6,-0.570141,-0.570141,agree
+B6b,0.479825,0.479825,agree
+B7,0.956082,0.956082,agree
+D3,101,101.0,agree
+O1,68.2,68.2,agree
+O1b,72.043796,72.0438,agree
+O1c,71.985401,71.9854,agree
+O1s2,60.366667,60.3667,agree
+O1s3,60.066667,60.0667,agree
+O1s4,59.083333,59.0833,agree
+O2,34.022556,34.0226,agree
+O3a,6.666667,6.66667,agree
+O3b,11.678832,11.6788,agree
+O4 Gujarat Giants,52.517986,52.518,agree
+O4 Patna Pirates,52.45098,52.451,agree
+O4 Tamil Thalaivas,29.104478,29.1045,agree
+O4 Telugu Titans,29.166667,29.1667,agree
+O4 U Mumba,53.807107,53.8071,agree
+O5a,10.00937,10.0094,agree
+O5b,21.489178,21.4892,agree
+O6a,1236,1236.0,agree
+O6b,65,65.0,agree
+O6c,1021,1021.0,agree
+O6d,953,953.0,agree
+O6e,Pardeep Narwal,Pardeep Narwal,agree
+O7,67.832142,67.8321,agree
+welch_p,-15.709769,-15.7098,agree
